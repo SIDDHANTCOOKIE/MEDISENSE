@@ -533,9 +533,6 @@ Contributions are welcome! Please follow these guidelines:
 
 This project is part of an educational initiative. Please check with the repository owner for specific licensing terms.
 
-## Contact
-
-Project Repository: [https://github.com/itzsouravkumar/mediSense-HMS](https://github.com/itzsouravkumar/mediSense-HMS)
 
 ## Acknowledgments
 
